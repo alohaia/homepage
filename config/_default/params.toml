@@ -15,7 +15,7 @@ hasCJKLanguage = true
     enable=false
   [daisy.comment]
     enable            = true
-    disable_on_local  = false
+    disable_on_local  = true
     repo              = 'alohaia/alohaia.github.io'
     repo_id           = 'MDEwOlJlcG9zaXRvcnkzNjgxNjY5NTY='
     category          = "Announcements"
