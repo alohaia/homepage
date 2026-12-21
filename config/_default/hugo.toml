@@ -1,5 +1,5 @@
 title = "Aloha's Blog"
-baseURL = 'https://daisilia.com/' # 需要 trailing slash
+baseURL = 'https://daisilia.com/' # trailing slash required
 theme = 'daisilia'
 enableEmoji = true
 
